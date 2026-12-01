@@ -35,6 +35,8 @@ SEED is not law, certification or institutional consensus. Its reference assessm
 
 [SEED in Practice / 01 — Multi-Model Stress Test](experiments/multi-model-stress-test-01/README.md) archives a five-case pilot in which three AI models assessed stress tests before and after seeing SEED's reference judgments. Seven of fifteen judgments were revised, all toward the reference; two disagreements remain. It is a small pilot, not a ranking or proof that the reference is correct.
 
+[SEED IN DIALOGUE](experiments/seed-in-dialogue/) follows public conversations about SEED, including objections, changes of mind and questions that remain open.
+
 ## License and attribution
 
 The SEED text and downloadable SEED files are available under [CC BY 4.0](LICENSE), as stated in the source documents. Credit Joowon Jo, SEED v0.1, the [canonical source](https://www.joowonjo.com/seed) and the license; identify modifications and do not imply endorsement.
